@@ -6,8 +6,8 @@
 #   game/Submods/wowm_jn_weather_drinks_idle/jn_weather_drinks_idle.rpy
 #
 # Required assets, preferred names:
-#   game/Submods/wowm_jn_weather_drinks_idle/assets/hot_chocolate.png
-#   game/Submods/wowm_jn_weather_drinks_idle/assets/strawberry_cream_milkshake.png
+#   game/Submods/wowm_jn_weather_drinks_idle/assets/wowm_hot_choco.png
+#   game/Submods/wowm_jn_weather_drinks_idle/assets/wowm_strawberry_cream_milkshake
 #
 # Optional milkshake fallback name also supported:
 #   game/Submods/wowm_jn_weather_drinks_idle/assets/milkshake.png
@@ -16,7 +16,7 @@
 #   jump idle_weather_hot_chocolate
 #   jump idle_weather_milkshake
 #
-# This file uses spaces only. Do not paste tabs into it. Use 4 spaces per indent.
+
 
 init -10 python:
     import datetime
@@ -323,12 +323,12 @@ label idle_weather_hot_chocolate:
             extend 4ksqss "{w=0.4}and you hovering around...{w=0.6}"
             n 2knmbg "...{w=0.4}I-{w=0.2}{nw}"
             extend 2cllbslsbl "It's not terrible."
-            n "Anyways,{w=0.3} away it goes —{w=0.67}{nw}"
-            extend " before I want another."
+            n 4ulraj "Anyways,{w=0.3} away it goes —{w=0.67}{nw}"
+            extend 2cchsm " before I want another."
 
         elif Natsuki.isHappy(higher=True):
-            n "Better put this down now,{w=0.78}{nw}"
-            extend " or I'll be wanting another before long."
+            n 1nslss "Better put this down now,{w=0.78}{nw}"
+            extend 2nsqct " or I'll be wanting another before long."
 
         else:
             $ random_response = renpy.random.randint(1, 2)
@@ -339,10 +339,10 @@ label idle_weather_hot_chocolate:
                 n 4nsrbg "I'm gonna put this away before I start wanting another one."
 
             elif random_response == 2:
-                n "Days like this are made for hot chocolate."
-                n "Not that I've been thinking about it all day or anything...{w=0.9}{nw}"
-                extend " okay,{w=0.3} maybe {cps=17}jusstt{/cps} a little."
-                n "Better put it away before I get too comfortable and ask for more."
+                n 2kcsbseaf "Days like this are made for hot chocolate."
+                n 5clrdvl "Not that I've been thinking about it all day or anything...{w=0.9}{nw}"
+                extend 7cwrsg " okay,{w=0.3} maybe {cps=17}jusstt{/cps} a little."
+                n 5nkrts "Better put it away before I get too comfortable and ask for more."
 
 
     show black zorder JN_BLACK_ZORDER with Dissolve(0.5)
@@ -374,8 +374,8 @@ label idle_weather_milkshake:
     n 1ullss "It's actually pretty nice out right now."
     n 2fchbg "Sunny weather means I get to have something cold and sweet."
     n 2fsqsm "A strawberry and cream milkshake sounds perfect..."
-    n 2fchsm "With just a dash of chocolate, obviously."
-    n 1uchbg "I'll grab one really quick!"
+    n 2fchsm "With just a dash of chocolate,{w=0.67} obviously."
+    n 1uchbg "I'll grab one real quick!"
 
     show black zorder JN_BLACK_ZORDER with Dissolve(0.5)
     show jn_wd_milkshake at jn_wd_idle_drink_anim zorder JN_PROP_ZORDER
@@ -383,16 +383,16 @@ label idle_weather_milkshake:
     play audio drawer
     hide black with Dissolve(0.5)
 
-    n 1fchbg "Okay, now this looks good."
-    n 2fcssm "Strawberry, cream, and just enough chocolate to make it better."
+    n 1fchbg "Okay,{w=0.12} now this looks good."
+    n 2fcssm "Strawberry,{w=0.2} cream,{w=0.17} and just enough chocolate to make it better."
     n 2fsqsm "Don't get jealous."
 
     window hide
     show natsuki drinks_sippy
     $ jnClickToContinue()
 
-    n 1uchsm "Mmm... that was really good."
-    n 2fcsss "Cold, sweet, and not too heavy."
+    n 1uchsm "Mmm...{w=0.3} that was really good."
+    n 2fcsss "Cold,{w=0.14} sweet,{w=0.12} and not too heavy."
     n 2fsqsm "I'm putting it away before I get brain freeze."
 
     show black zorder JN_BLACK_ZORDER with Dissolve(0.5)
