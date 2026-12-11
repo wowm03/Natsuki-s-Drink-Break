@@ -7,7 +7,7 @@
 #
 # Required assets, preferred names:
 #   game/Submods/wowm_jn_weather_drinks_idle/assets/wowm_hot_choco.png
-#   game/Submods/wowm_jn_weather_drinks_idle/assets/wowm_strawberry_cream_milkshake
+#   game/Submods/wowm_jn_weather_drinks_idle/assets/wowm_strawberry_cream_milkshake.png
 #
 # Optional milkshake fallback name also supported:
 #   game/Submods/wowm_jn_weather_drinks_idle/assets/milkshake.png
